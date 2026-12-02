@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App decisions
+- Keep report validation and classification local and deterministic, without persisting health values, so the educational demo stays transparent and private.
